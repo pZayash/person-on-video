@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Веса и экспортированные модели (скачиваются/создаются при первом запуске)
+*.pt
+yolov8*_openvino_model/
+
+# Результаты работы скрипта
+detections_report*/
+test_accuracy_raw/
+
+# Локальные видео и крупные медиа
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# IDE и инструменты
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
